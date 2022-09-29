@@ -1,5 +1,8 @@
 2022.9.29 Metallic 기능과 Emission 기능을 사용해 날 중심이 발광하는 기본무기 쿠나이 제작
 
+2022.9.29 기본 상의 모델링
+![image](https://user-images.githubusercontent.com/71422855/193133468-205e63af-5bad-48e9-b4da-7bd3f44a5f12.png)
+
 
 
 
