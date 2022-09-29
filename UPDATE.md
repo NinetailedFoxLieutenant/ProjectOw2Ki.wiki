@@ -2,7 +2,7 @@
 
 2022.9.29
 ![image](https://user-images.githubusercontent.com/71422855/193133468-205e63af-5bad-48e9-b4da-7bd3f44a5f12.png)
-KIRIKO의 헤드를 제외한 바디부분 모델링, 기본 상의 모델링
+헤드를 제외한 바디부분 모델링, 기본 상의 모델링
 
 
 
