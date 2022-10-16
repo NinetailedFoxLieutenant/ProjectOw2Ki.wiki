@@ -9,7 +9,8 @@
 
 *모델 파일은 신체(머리 제외) 완성시 릴리스에 Blender 파일, FBX파일로 업로드예정
 
-2022.10.17 귀찮아서 언패킹 프로젝트로 변경 (모든 파일)
-저장공간 부족으로 인해 클라우드 서버 대여할까 말까 고민중
+2022.10.17 귀찮아서 그냥 모델 뽑기로 변경
++유포하면 문제생길거 같아서 푸는건 포기
 
 ![image](https://user-images.githubusercontent.com/71422855/196053120-a6ca0bfb-d88a-499e-8088-cf2927bd2cc7.png)
+![image](https://user-images.githubusercontent.com/71422855/196053144-4fd1bf00-cd10-4a0a-be28-4cb92a4d1f42.png)
